@@ -5,7 +5,7 @@ import { UserOutlined, MailOutlined, BellOutlined, SecurityScanOutlined } from '
 const { Option } = Select;
 const { TextArea } = Input;
 
-const SettingsScreen = () => {
+const SettingScreen = () => {
   const [emailNotifications, setEmailNotifications] = useState(true);
   const [pushNotifications, setPushNotifications] = useState(false);
   const [darkMode, setDarkMode] = useState(false);
@@ -255,4 +255,4 @@ const SettingsScreen = () => {
   );
 };
 
-export default SettingsScreen;
+export default SettingScreen;

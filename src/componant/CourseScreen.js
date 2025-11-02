@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Card, Row, Col, Button, Tag, Space, Avatar, Modal, Input } from 'antd';
 import { PlusOutlined, EditOutlined, DeleteOutlined, EyeOutlined, UserOutlined } from '@ant-design/icons';
-import { coursesData } from '../data/mockData';
-import { LEVEL_COLORS } from '../utils/constant';
+import { coursesData } from '../data/MopData';
+import { LEVEL_COLORS } from '../utils/Constant';
 
-const CoursesScreen = () => {
+const CourseScreen = () => {
   const [courses, setCourses] = useState(coursesData);
   const [isModalVisible, setIsModalVisible] = useState(false);
 
@@ -163,4 +163,4 @@ const CoursesScreen = () => {
   );
 };
 
-export default CoursesScreen;
+export default CourseScreen;
