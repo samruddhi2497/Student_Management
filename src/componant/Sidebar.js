@@ -1,4 +1,4 @@
-import { BookOutlined, DashboardOutlined, SettingOutlined, LogoutOutlined, UserOutlined, HomeFilled, BookTwoTone, BorderBottomOutlined, ProfileFilled, ProfileTwoTone, CarOutlined } from '@ant-design/icons';
+import { BookOutlined, DashboardOutlined, SettingOutlined, LogoutOutlined, UserOutlined } from '@ant-design/icons';
 import { Layout, Menu } from 'antd';
 // import Sider from 'antd/es/layout/Sider';
 import React, { useState } from 'react'
@@ -35,46 +35,46 @@ const [collapsed, setCollapsed] = useState(false);
       icon: <SettingOutlined />,
       label: 'Settings',
     },
-    {
-      key: 'demo',
-      icon: <SettingOutlined />,
-      label: 'demo',
-    },
+    // {
+    //   key: 'demo',
+    //   icon: <SettingOutlined />,
+    //   label: 'demo',
+    // },
     {
       key: 'logout',
       icon: <LogoutOutlined/>,
       label: 'logout',
     },
-    {
-      key: 'demo1screen',
-      icon: <HomeFilled/>,
-      label:'demo1screen'
-    },
-    {
-      key: 'demo2screen',
-      icon: <BorderBottomOutlined/>,
-      label:'demo2screen'
-    },
-    {
-      key: 'demo2screen',
-      icon: <BorderBottomOutlined/>,
-      label:'demo2screen'
-    },
-    {
-      key: 'profile',
-      icon: <ProfileFilled/>,
-      label:'profile'
-    },
-    {
-      key: 'profile2',
-      icon: <ProfileTwoTone/>,
-      label:'profile2'
-    },
-     {
-      key: 'carousal',
-      icon: <CarOutlined/>,
-      label:'carousal'
-    }
+  //   {
+  //     key: 'demo1screen',
+  //     icon: <HomeFilled/>,
+  //     label:'demo1screen'
+  //   },
+  //   {
+  //     key: 'demo2screen',
+  //     icon: <BorderBottomOutlined/>,
+  //     label:'demo2screen'
+  //   },
+  //   {
+  //     key: 'demo2screen',
+  //     icon: <BorderBottomOutlined/>,
+  //     label:'demo2screen'
+  //   },
+  //   {
+  //     key: 'profile',
+  //     icon: <ProfileFilled/>,
+  //     label:'profile'
+  //   },
+  //   {
+  //     key: 'profile2',
+  //     icon: <ProfileTwoTone/>,
+  //     label:'profile2'
+  //   },
+  //    {
+  //     key: 'carousal',
+  //     icon: <CarOutlined/>,
+  //     label:'carousal'
+  //   }
   ];
 
   const handleMenuClick = ({ key }) => {
